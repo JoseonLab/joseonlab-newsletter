@@ -1,0 +1,250 @@
+<title>조선혁신소 데일리 브리핑</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>:root{--c:#22406B;--c-deep:#1B3357;--c-soft:#EAF1F9;--page:#FFFFFF;--line:#DDE4EE;
+  --ttl:#1B2A44;--txt:#46536A;--mut:#94A3B8;--up:#C0392B;--shell:#DFE5EC;--key:#B45309;--key-soft:#FDF3E3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--shell);color:#46536A;
+  font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;hyphens:none;text-wrap:pretty;-webkit-font-smoothing:antialiased}
+.deck{max-width:1280px;margin:0 auto;padding:26px 16px 40px;display:flex;flex-direction:column;gap:20px}
+.frame{width:100%;aspect-ratio:1280/720;overflow:hidden;border-radius:6px;
+  box-shadow:0 10px 30px rgba(16,24,40,.16);background:#fff}
+.slide{width:1280px;height:720px;overflow:hidden;transform-origin:top left;transform:scale(var(--s,1));
+  position:relative;background:var(--page);padding:52px 100px 50px;display:flex;flex-direction:column}
+.slide::before{content:"";position:absolute;top:0;left:0;right:0;height:10px;background:var(--c)}
+.inner{flex:1;min-height:0;display:flex;flex-direction:column;transform-origin:top left}
+.wm{position:absolute;right:100px;bottom:18px;font-size:14px;font-weight:700;color:#0f172a;opacity:.14;letter-spacing:1.5px}
+
+.cover{background:#fff;padding:0}
+.cover::before{height:14px;background:var(--c-deep)}
+.cov-txt{position:absolute;left:56px;top:56px;width:600px}
+.cov-eyebrow{font-size:14px;font-weight:900;color:var(--ttl);letter-spacing:2.4px}
+.cov-title{font-size:52px;font-weight:900;color:var(--c-deep);letter-spacing:-1.6px;line-height:1.18;margin:20px 0 0}
+.cov-lead{font-size:19px;font-weight:500;color:var(--txt);line-height:1.5;margin:22px 0 0}
+.cov-meta{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;font-weight:700;color:var(--ttl)}
+.cov-meta i{display:block;width:22px;height:3px;background:var(--c-deep);border-radius:2px}
+.cov-art{position:absolute;left:52px;bottom:44px;width:740px}
+.cov-art img{width:100%;height:auto;display:block}
+.cov-index{position:absolute;right:56px;top:56px;width:420px;height:608px;background:var(--c-deep);
+  border-radius:8px;padding:26px 30px;display:flex;flex-direction:column}
+.cov-ixhead{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+.cov-ixttl{font-size:19px;font-weight:900;color:#fff}
+.cov-ixsub{font-size:11px;font-weight:700;color:#93A7C4;letter-spacing:3px}
+.cov-ixlist{list-style:none;margin:0;padding:0;flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.cov-ix{display:flex;gap:14px;align-items:flex-start;padding:9px 0;border-top:1px solid rgba(255,255,255,.16)}
+.cov-ixno{font-size:11.5px;font-weight:900;color:#8FA5C6;padding-top:3px;width:20px;flex-shrink:0}
+.cov-ixnm{font-size:15px;font-weight:700;color:#fff;letter-spacing:-.2px}
+.cov-ixsb{display:block;font-size:11px;font-weight:500;color:#9FB2CD;margin-top:3px}
+
+.chip{display:inline-flex;flex-shrink:0;align-items:center;gap:9px;align-self:flex-start;
+  font-size:16px;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:8px 20px}
+.chip i{width:8px;height:8px;border-radius:50%;background:#fff;opacity:.85}
+.chip .no{font-size:12px;font-weight:700;color:#B8CBE4;margin-left:5px;letter-spacing:.6px}
+
+.stitle{flex-shrink:0;font-size:34px;font-weight:900;color:var(--c-deep);letter-spacing:-1.1px;line-height:1.2;margin:30px 0 0;text-wrap:balance}
+.rule{height:3px;flex:0 0 3px;margin:24px 0 26px;border-radius:3px;background:linear-gradient(90deg,var(--c),rgba(34,64,107,.10))}
+.lead{flex-shrink:0;font-size:14.5px;line-height:1.7;color:var(--ttl);font-weight:500;margin:0 0 24px;max-width:76ch}
+
+.row{display:flex;flex-shrink:0;gap:24px}
+.nc{flex:1;min-width:0;position:relative;border:1.5px solid var(--line);border-radius:16px;
+  padding:22px 24px 20px;background:#FCFDFE;display:flex;flex-direction:column}
+.nc::before{content:"";position:absolute;left:0;top:20px;bottom:20px;width:4px;background:var(--c);border-radius:0 4px 4px 0}
+.nc.key::before{background:var(--key)}
+.kick{align-self:flex-start;font-size:12px;font-weight:900;color:var(--c);
+  background:var(--c-soft);padding:5px 11px;border-radius:7px;letter-spacing:.3px}
+.kick.key{background:var(--key-soft);color:var(--key)}
+.nc h3{font-size:18px;font-weight:900;color:var(--ttl);letter-spacing:-.7px;line-height:1.4;margin:14px 0 13px;text-wrap:balance}
+.flow{margin:0;font-size:12.9px;line-height:1.85;color:var(--txt);letter-spacing:-.15px}
+.flow span.s{display:block;margin-bottom:9px}
+.flow span.s:last-of-type{margin-bottom:0}
+.flow .read{color:var(--ttl);font-weight:500}
+.n{font-weight:700;color:var(--ttl);white-space:nowrap}
+.n.up{color:var(--up)}
+.nb{white-space:nowrap}
+.src{margin-top:auto;padding-top:14px;font-size:10.5px;line-height:1.6;color:var(--mut)}
+.src a{color:var(--c);text-decoration:none;border-bottom:1px dotted rgba(34,64,107,.5)}
+.xref{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;color:var(--c);
+  background:var(--c-soft);border-radius:5px;padding:2px 7px}
+
+.dl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.dl li{padding-bottom:15px;border-bottom:1px solid #EEF2F7}
+.dl li:last-child{border-bottom:none;padding-bottom:0}
+.dl b{display:block;font-size:14px;font-weight:800;color:var(--ttl);line-height:1.42}
+.dl p{margin:6px 0 0;font-size:12px;line-height:1.7;color:var(--txt)}
+.dl a{display:inline-block;margin-top:5px;font-size:10.5px;color:var(--c);text-decoration:none;border-bottom:1px dotted rgba(34,64,107,.5)}
+
+.apply{display:flex;flex-shrink:0;gap:16px;align-items:flex-start;margin:20px 0 0;background:var(--c-soft);
+  border:1.5px solid #D3E1F0;border-radius:14px;padding:16px 20px}
+.apply-tag{flex-shrink:0;font-size:13px;font-weight:900;color:#fff;background:var(--c);border-radius:8px;padding:6px 13px;white-space:nowrap}
+.apply ul{margin:0;padding-left:17px;font-size:13.2px;line-height:1.8;color:#33507B;letter-spacing:-.15px}
+.apply li{margin:2px 0}
+.apply b{color:var(--c-deep)}
+.foot-note{flex-shrink:0;margin:16px 0 0;font-size:11.5px;color:var(--mut)}
+
+.drow{display:flex;flex-shrink:0;gap:24px}
+.panel{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:16px;background:#FCFDFE;
+  padding:15px 18px;display:flex;flex-direction:column}
+.panel h4{margin:0;font-size:16px;font-weight:900;color:var(--ttl)}
+.panel .psub{font-size:11px;color:var(--mut);margin:3px 0 9px;padding-bottom:8px;border-bottom:1.5px solid #F1F5F9}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--txt);margin-top:6px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.dtable{width:100%;border-collapse:collapse;font-size:12px}
+.dtable th{font-size:9.5px;font-weight:900;color:#8290A3;text-align:right;padding:0 4px 7px 0;border-bottom:1px solid #E8EEF5}
+.dtable th:first-child{text-align:left}
+.dtable td{padding:15px 4px;border-top:1px solid #EDF1F6;text-align:right;font-weight:900;color:#1F3550}
+.dtable td:first-child{text-align:left;font-weight:700;color:#172B45}
+.dtable td small{display:block;font-size:8px;font-weight:600;color:#A0ACBA;margin-top:1px}
+.dtable .rk{color:#9BACBF;font-size:10px;font-weight:700;margin-right:7px}
+.dtable .up{color:#E3483E}.dtable .flat{color:#68778A}
+.dgrid{flex-shrink:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 0}
+.dgrid article{border:1px solid #DFE8F2;border-radius:12px;background:#F7FAFD;padding:10px 12px}
+.dgrid em{display:block;font-style:normal;font-size:9px;font-weight:900;color:#5B8FCA;letter-spacing:.6px}
+.dgrid b{display:block;font-size:14px;color:#142B45;margin:3px 0}
+.dgrid p{margin:0;font-size:9.5px;font-weight:600;line-height:1.45;color:#68798D}
+.dgrid .action{background:#173653;border-color:#173653}
+.dgrid .action em{color:#92C5FF}.dgrid .action b{color:#fff}.dgrid .action p{color:#DCE8F6}
+.srcbar{display:flex;flex-shrink:0;align-items:center;gap:16px;margin:20px 0 0;background:var(--c-soft);
+  border:1.5px solid #D3E1F0;border-radius:14px;padding:11px 18px;font-size:13px;color:#33507B}
+.srcbar b{color:var(--c);font-weight:900;padding-right:16px;border-right:1.5px solid #C6D7EA;white-space:nowrap}
+
+.wo{flex-shrink:0;border:1.5px solid var(--line);border-radius:16px;background:#FCFDFE;overflow:hidden}
+.wo-r{display:grid;grid-template-columns:1fr 104px 124px 132px 128px 92px;align-items:center;
+  gap:0 14px;padding:22px 24px;border-top:1px solid #EDF1F6}
+.wo-h{padding:12px 22px;border-top:none;background:#FAFCFE}
+.wo-h span{font-size:10px;font-weight:900;color:#8290A3;letter-spacing:.7px}
+.wo-t{font-size:15.5px;font-weight:900;color:var(--ttl);letter-spacing:-.3px;line-height:1.35}
+.wo-why{margin:5px 0 0;font-size:11.8px;color:var(--txt);line-height:1.5}
+.wo-fmt{display:flex;align-items:center;gap:9px}
+.mock{border:1.8px solid var(--c);border-radius:3px;background:#D9E5F3;flex-shrink:0}
+.mock.sq{width:26px;height:32px}.mock.pt{width:19px;height:34px}.mock.sl{width:34px;height:21px}
+.wo-fmt em{font-style:normal;font-size:10.5px;font-weight:800;color:var(--c);line-height:1.3}
+.wo-c{font-size:12px;color:var(--ttl);font-weight:600}
+.wo-c.mut{color:var(--txt);font-weight:500}
+.wo-src{font-size:11px;font-weight:700;color:var(--c);background:var(--c-soft);border-radius:5px;padding:3px 8px;justify-self:start}
+.wo-due{font-size:13px;font-weight:900;color:#C0392B;text-align:right}
+.wo-due small{display:block;font-size:9.5px;font-weight:700;color:var(--mut);margin-top:1px}
+
+.kit{background:var(--page)}
+.kit-sub{font-size:14px;color:var(--txt);margin:0 0 4px}
+.chgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 auto}
+.ch{display:flex;align-items:center;gap:16px;background:#FCFDFE;border:1px solid var(--line);border-radius:14px;padding:18px 22px;text-decoration:none}
+.ch-ico{width:38px;height:38px;border-radius:9px;flex-shrink:0;display:block;object-fit:contain;background:#fff;border:1px solid #EEF2F7}
+.ch-nm{display:block;font-size:15px;font-weight:900;color:var(--ttl)}
+.ch-id{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.ch .arw{margin-left:auto;color:var(--c);font-size:17px;font-weight:700}
+.kit-foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;font-size:12px;color:var(--ttl);font-weight:700}
+.kit-foot span{color:var(--mut);font-weight:500}
+
+/* v2 — 2026-10-09 원고부터 (render.V2_FROM). 담당자 지시 261008: 「글자가 너무 작다, 핵심만 간결하게」.
+   brief.css 위에 덮어씁니다. 9/10~10/8 발행본은 이 파일 없이 조판되므로 골든 대조가 그대로입니다.
+   글자를 키운 만큼 원고 길이를 줄입니다 — 카드 문장 35자 안쪽(prompts/brief_writer.md 「v2 길이」). */
+
+/* 쪽 머리 — 간격을 줄여 본문 자리를 만든다 */
+.chip{font-size:16px;padding:7px 18px}
+.stitle{font-size:32px;margin:14px 0 0}
+.rule{margin:16px 0 18px}
+.lead{font-size:18px;line-height:1.6;margin:0 0 16px;font-weight:700;max-width:none}
+
+/* 카드 */
+.row{gap:20px}
+.nc{padding:18px 20px 16px}
+.kick{font-size:13px;padding:4px 10px}
+.nc h3{font-size:20px;line-height:1.35;margin:10px 0 10px}
+.flow{font-size:16px;line-height:1.6;letter-spacing:-.2px}
+.flow span.s{margin-bottom:6px}
+.src{font-size:11.5px;padding-top:10px}
+.xref{font-size:11.5px}
+
+/* 목록 카드 */
+.dl{gap:12px}
+.dl li{padding-bottom:11px}
+.dl b{font-size:16.5px;line-height:1.38}
+.dl p{font-size:14.5px;line-height:1.6;margin-top:4px}
+.dl a{font-size:12px}
+
+/* 제안 상자 */
+.apply{margin:16px 0 0;padding:14px 20px;gap:18px}
+.apply-tag{font-size:14px;padding:6px 13px}
+.apply ul{font-size:15.5px;line-height:1.6;color:#2A4670}
+.apply li{margin:1px 0}
+
+/* 작업표 */
+.wo-r{padding:11px 22px}
+.wo-h span{font-size:11.5px}
+.wo-t{font-size:17px}
+.wo-why{font-size:13.5px;margin-top:4px}
+.wo-fmt em{font-size:12px}
+.wo-c{font-size:13.5px}
+.wo-src{font-size:12px}
+.wo-due{font-size:15px}
+.wo-due small{font-size:11px}
+.srcbar{font-size:14px;padding:10px 18px}
+
+/* 추이 · 진단 */
+.panel h4{font-size:17px}
+.panel .psub{font-size:12.5px}
+.legend{font-size:12.5px}
+.dtable{font-size:13.5px}
+.dtable th{font-size:11px}
+.dtable td{padding:7px 4px}
+.dtable td small{font-size:10px}
+.dtable .rk{font-size:11.5px}
+.dgrid em{font-size:11px}
+.dgrid b{font-size:15.5px}
+.dgrid p{font-size:11.5px}
+
+/* 표지 */
+.cov-lead{font-size:21px}
+.cov-ixsb{font-size:12px}
+.dgrid{margin:12px 0 0;gap:10px}
+.dgrid article{padding:8px 11px}
+.panel{padding:12px 16px}
+
+/* 상품 카테고리 쪽 v2 (261008): 그래프 빼고 진단표(소분류 줄) + 소분류 설명 카드 크게 */
+.dwide{display:grid;grid-template-columns:1.12fr 1fr;gap:20px}
+.dwide .panel{display:flex;flex-direction:column}
+.dtable tr.sub td{padding:2px 4px 3px;border-top:0;font-size:12.5px;color:#4F6A8A;font-weight:800}
+.dtable tr.sub td:first-child{padding-left:26px;font-weight:700;color:#2C4766}
+.dtable tr.sub .kw{font-size:10.5px;font-weight:600;color:#8495A9;margin-left:8px}
+.dtable .sb{color:#B3C0CF;margin-right:6px}
+.dnote{margin:auto 0 0;padding-top:10px;border-top:1px solid #EEF2F7;font-size:11px;color:var(--mut);line-height:1.6}
+.dgrid.big{grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:14px;margin:0}
+.dgrid.big article{padding:16px 18px;border-radius:16px;display:flex;flex-direction:column}
+.dgrid.big em{font-size:12.5px}
+.dgrid.big b{font-size:20px;margin:6px 0 8px;line-height:1.3}
+.dgrid.big p{font-size:14.5px;line-height:1.6;color:#4F6278}
+.dgrid.big .action p{color:#DCE8F6}
+.dwide .dtable td{padding-top:5px;padding-bottom:4px}
+.dwide .panel h4{margin-bottom:6px}
+
+/* 261016~ 뉴스 카드 원문 링크 */
+.org{display:inline-block;margin-top:4px;font-weight:700}
+</style>
+<style>@page{size:1280px 720px;margin:0}
+@media print{body{background:#fff}.deck{max-width:none;margin:0;padding:0;gap:0;display:block}
+.frame{width:1280px;height:720px;aspect-ratio:auto;border-radius:0;box-shadow:none;page-break-after:always;overflow:hidden}
+.frame:last-of-type{page-break-after:auto}.slide{transform:none !important}}</style>
+<div class="deck"><div class="frame"><section class="slide cover">
+<div class="cov-txt"><div class="cov-eyebrow">조선혁신소 · DAILY BRIEFING</div>
+<h1 class="cov-title">항만 5곳을<br>청정에너지 거점으로 키웁니다.</h1><p class="cov-lead">모두의 창업은 연 2만명으로 늘고,<br>K뷰티는 큐텐재팬 44개 부문 1위입니다.</p>
+<div class="cov-meta"><i></i>트렌드 뉴스레터 · <span class="nb">2026-12-10</span></div></div>
+<div class="cov-art"><img src="https://joseonlab.github.io/joseonlab-newsletter/assets/cover-911.png" alt="조선혁신소 캐릭터 표지 일러스트"></div>
+<aside class="cov-index"><div class="cov-ixhead"><span class="cov-ixttl">목차</span><span class="cov-ixsub">INDEX</span></div>
+<ol class="cov-ixlist dense"><li class="cov-ix"><span class="cov-ixno">01</span><div><span class="cov-ixnm">국내·글로벌 빅 트렌드 ①</span><span class="cov-ixsb">K-GX 항만 · 모두의 창업 · 순환경제</span></div></li><li class="cov-ix"><span class="cov-ixno">02</span><div><span class="cov-ixnm">국내·글로벌 빅 트렌드 ②</span><span class="cov-ixsb">큐텐재팬 · 피치링크 · Exa</span></div></li><li class="cov-ix"><span class="cov-ixno">03</span><div><span class="cov-ixnm">콘텐츠 업계 동향 ①</span><span class="cov-ixsb">검색 광고 · 공공 브랜드 · 숏폼 레시피</span></div></li><li class="cov-ix"><span class="cov-ixno">04</span><div><span class="cov-ixnm">콘텐츠 업계 동향 ②</span><span class="cov-ixsb">편의점 캐릭터 · 키즈 게임 · AI 숏폼 드라마</span></div></li><li class="cov-ix"><span class="cov-ixno">05</span><div><span class="cov-ixnm">AI 최신 동향</span><span class="cov-ixsb">기업 공식 블로그</span></div></li><li class="cov-ix"><span class="cov-ixno">06</span><div><span class="cov-ixnm">소비시장 동향 ①</span><span class="cov-ixsb">ESG 실천 · 정책·제도 · 소비 흐름</span></div></li><li class="cov-ix"><span class="cov-ixno">07</span><div><span class="cov-ixnm">소비시장 동향 ②</span><span class="cov-ixsb">식품소비행태조사 · 서울국제정원박람회 · 농진청 R&amp;D 공모</span></div></li><li class="cov-ix"><span class="cov-ixno">08</span><div><span class="cov-ixnm">판촉 품목 검색 수요</span><span class="cov-ixsb">네이버 검색광고</span></div></li><li class="cov-ix"><span class="cov-ixno">09</span><div><span class="cov-ixnm">콘텐츠 기획 제안</span><span class="cov-ixsb">이번 주에 만들 것</span></div></li><li class="cov-ix"><span class="cov-ixno">10</span><div><span class="cov-ixnm">AI 기술 적용 제안</span><span class="cov-ixsb">에이전트 반영</span></div></li><li class="cov-ix"><span class="cov-ixno">11</span><div><span class="cov-ixnm">공공 입찰 · 경쟁 동향</span><span class="cov-ixsb">나라장터 · 경쟁 서비스</span></div></li><li class="cov-ix"><span class="cov-ixno">12</span><div><span class="cov-ixnm">상품 카테고리 진단표</span><span class="cov-ixsb">중분류 › 소분류 · 검색어</span></div></li></ol><style>.cov-ixlist.dense .cov-ix{padding:5px 0}.cov-ixlist.dense .cov-ixnm{font-size:14px}.cov-ixlist.dense .cov-ixsb{margin-top:1px}</style></aside><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>국내·글로벌 빅 트렌드 ①<span class="no">01 / 12</span></span><h2 class="stitle">국내·글로벌 빅 트렌드 ①</h2><div class="rule"></div><p class="lead">국내는 <span class="n">항만 · 창업 · 순환경제</span>에 예산이 모입니다.</p><div class="row"><article class="nc key"><span class="kick key">국내 · 녹색대전환</span><h3>5개 항만, 청정에너지 거점</h3><p class="flow"><span class="s">정부가 K-GX 후속 <span class="n">탄소중립항만 전략</span>을 냈습니다.</span><span class="s">2035년까지 울산·부산 등 5개 항만, 13兆 시장입니다.</span><span class="s read">항만 기업용 <span class="n">터미널 소개 영상</span>은 구독 상품입니다.</span></p><p class="src">출처: 대한경제·전민일보 보도 · 2026-12-09<br><span class="org"><a href="https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091032057380577" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="http://www.jeonmin.co.kr/news/articleView.html?idxno=452011" target="_blank" rel="noopener">원문 2 &#8599;</a></span><br><span class="xref">12/8 01쪽</span></p></article><article class="nc"><span class="kick">국내 · 창업 지원</span><h3>모두의 창업, 연 2만명</h3><p class="flow"><span class="s">정부가 「모두의 창업」을 연 <span class="n">2만명</span>으로 늘립니다.</span><span class="s">창업도시는 4곳→10곳, 지역 이전 땐 최대 5억원입니다.</span><span class="s read">1인 창업가용 <span class="n">사업 소개 영상</span>은 구독 상품입니다.</span></p><p class="src">출처: 이투데이·매일일보 보도 · 2026-12-09<br><span class="org"><a href="https://www.etoday.co.kr/news/view/2659002" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.m-i.kr/news/articleView.html?idxno=2029123" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">국내 · 순환경제</span><h3>무채굴 순환경제 10년 계획</h3><p class="flow"><span class="s">정부가 「무채굴 순환경제」 10년 계획을 냈습니다.</span><span class="s">2036년 순환이용률 82%, 내년 국고 <span class="n">4562억원</span>입니다.</span><span class="s read">재활용 기업용 <span class="n">자원순환 안내 영상</span>은 구독 상품입니다.</span></p><p class="src">출처: 대한전문건설신문 보도 · 2026-12-09<br><span class="org"><a href="https://www.koscaj.com/news/articleView.html?idxno=327901" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">💡 조선혁신소 AI가 제안하는 기획안</span><ul><li>「터미널 소개 영상 구독」 · 항만 에너지 기업 · 시안 1장</li><li>「사업 소개 영상 구독」 · 1인 창업가 · 샘플 1편</li><li>「자원순환 안내 영상 구독」 · 재활용 기업 · 목차 1장</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>국내·글로벌 빅 트렌드 ②<span class="no">02 / 12</span></span><h2 class="stitle">국내·글로벌 빅 트렌드 ②</h2><div class="rule"></div><p class="lead">해외에선 <span class="n">큐텐재팬 · 북미 공동구매 · AI 검색</span>을 봅니다.</p><div class="row"><article class="nc"><span class="kick">해외 · 큐텐재팬</span><h3>K뷰티, 44개 부문 1위</h3><p class="flow"><span class="s">큐텐재팬 「메가 뷰티 어워즈 2026」 결과가 나왔습니다.</span><span class="s">62개 부문 중 <span class="n">44개</span>가 K뷰티, 톱10 중 9개입니다.</span><span class="s read">일본 진출 브랜드용 <span class="n">상품 상세 영상</span>은 구독 상품입니다.</span></p><p class="src">출처: 비욘드포스트·전자신문 보도 · 2026-12-09<br><span class="org"><a href="http://www.beyondpost.co.kr/view.php?ud=202612090848391146a9e4dd7f_30" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.etnews.com/20261209000074" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">해외 · 북미 공동구매</span><h3>피치링크, 북미로 확대</h3><p class="flow"><span class="s">인플루언서 공동구매 피치링크가 북미로 넓힙니다.</span><span class="s">아마존·틱톡샵 물류를 연계해 미국 재고로 출고합니다.</span><span class="s read">입점 브랜드용 <span class="n">공동구매 숏폼</span>은 구독 상품입니다.</span></p><p class="src">출처: 머니투데이 보도 · 2026-12-09<br><span class="org"><a href="https://www.mt.co.kr/industry/2026/12/09/2026120914244534352" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article><article class="nc"><span class="kick">해외 · AI 검색</span><h3>Exa, $500M 투자 유치</h3><p class="flow"><span class="s">AI 에이전트 검색엔진 Exa가 <span class="n">$500M</span>을 유치했습니다.</span><span class="s">몸값은 $7B, 7개월 새 세 배가 됐습니다.</span><span class="s read">AI 검색에 잡히는 <span class="n">브랜드 설명 페이지</span>를 구독제로 냅니다.</span></p><p class="src">출처: TechCrunch · 2026-12-09<br><span class="org"><a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">💡 조선혁신소 AI가 제안하는 기획안</span><ul><li>「상품 상세 영상 구독」 · 일본 진출 K뷰티 · 샘플 1편</li><li>「공동구매 숏폼 구독」 · 북미 진출 브랜드 · 시안 1장</li><li>「AI 검색 설명 페이지 구독」 · 중소 브랜드 · 목차 1장</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>콘텐츠 업계 동향 ①<span class="no">03 / 12</span></span><h2 class="stitle">콘텐츠 업계 동향 ①</h2><div class="rule"></div><p class="lead"><span class="n">제로클릭 · 공공 브랜드 · 숏폼 레시피</span>가 업계 화제입니다.</p><div class="row"><article class="nc"><span class="kick">AI 검색 광고</span><h3>한국타이어, 제로클릭 대응</h3><p class="flow"><span class="s">한국타이어가 디지털 광고대상 검색 금상을 받았습니다.</span><span class="s">구글 「AI 맥스」를 미국서 먼저 쓰고 27개국을 공략했습니다.</span><span class="s read">검색 광고도 <span class="n">제로클릭</span>에 맞춥니다.</span></p><p class="src">출처: 뉴시스·파이낸셜뉴스 보도 · 2026-12-09<br><span class="org"><a href="https://www.newsis.com/view/NISX20261209_0003901668" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.fnnews.com/news/202612091211378947" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">공공 브랜드</span><h3>메타포, 공공브랜드 3관왕</h3><p class="flow"><span class="s">메타포가 제4회 공공브랜드 대상 3개 부문 수상했습니다.</span><span class="s">본편·숏폼 17편 누적 조회수가 약 <span class="n">265만회</span>입니다.</span><span class="s read">공공 브랜드도 <span class="n">시리즈 숏폼</span>으로 알립니다.</span></p><p class="src">출처: IT조선·이코노미스트 보도 · 2026-12-09<br><span class="org"><a href="https://it.chosun.com/news/articleView.html?idxno=3000000002975" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://economist.co.kr/article/view/ecn202612090033" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">숏폼 레시피</span><h3>면사랑, SNS마케팅 우수상</h3><p class="flow"><span class="s">면사랑이 디지털 광고 대상 SNS마케팅 우수상을 받았습니다.</span><span class="s">요리 블로거와 「면요리.zip」, 숏폼 「누들꿀팁」을 냈습니다.</span><span class="s read">식품은 <span class="n">레시피 숏폼</span>으로 손님을 만납니다.</span></p><p class="src">출처: 뉴스1·디지털타임스 보도 · 2026-12-09<br><span class="org"><a href="https://www.news1.kr/industry/distribution/6380519" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.dt.co.kr/article/12099743" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">&#128161; 우리 회사 적용</span><ul><li>제로클릭 검색 광고 1장 — 한국타이어</li><li>공공 시리즈 숏폼 1장 — 메타포</li><li>숏폼 레시피 기획 1장 — 면사랑</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>콘텐츠 업계 동향 ②<span class="no">04 / 12</span></span><h2 class="stitle">콘텐츠 업계 동향 ②</h2><div class="rule"></div><div class="row"><article class="nc"><span class="kick">캐릭터 협업</span><h3>세븐일레븐 캐릭터 350%↑</h3><p class="flow"><span class="s">세븐일레븐이 헬로키티 성탄 굿즈 4종을 냈습니다.</span><span class="s">캐릭터 상품 매출이 <span class="n">350%</span> 늘고, 케이크 2만개가 완판됐습니다.</span><span class="s read">굿즈 손님이 <span class="n">4050세대</span>까지 늘었습니다.</span></p><p class="src">출처: 뉴스1·데일리스마트 보도 · 2026-12-09<br><span class="org"><a href="https://www.news1.kr/industry/distribution/6380503" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="http://www.dailysmart.co.kr/news/articleView.html?idxno=133863" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">키즈 IP</span><h3>아기상어, 넷플릭스 게임</h3><p class="flow"><span class="s">아기상어가 K-캐릭터 최초로 넷플릭스 키즈 앱에 나옵니다.</span><span class="s">더핑크퐁컴퍼니는 영상 중심 사업을 게임으로 넓힙니다.</span><span class="s read">캐릭터 IP는 <span class="n">게임</span>으로 더 오래 갑니다.</span></p><p class="src">출처: 데일리안·bnt뉴스 보도 · 2026-12-09<br><span class="org"><a href="https://www.dailian.co.kr/news/view/1724918/" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.bntnews.co.kr/article/view/bnt202612090140" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">AI 숏폼 드라마</span><h3>중국 AI 숏폼 속 K뷰티</h3><p class="flow"><span class="s">중국에서 AI 숏폼 드라마가 마케팅 수단으로 떴습니다.</span><span class="s">K뷰티는 한한령 완화를 틈타 드라마에 나옵니다.</span><span class="s read">숏폼 드라마는 <span class="n">새 광고 자리</span>가 됩니다.</span></p><p class="src">출처: 머니투데이 보도 · 2026-12-10<br><span class="org"><a href="https://www.mt.co.kr/living/2026/12/10/2026120916281162537" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">&#128161; 우리 회사 적용</span><ul><li>헬로키티 성탄 굿즈 1장 — 세븐일레븐</li><li>키즈 게임 진출 1장 — 더핑크퐁컴퍼니</li><li>AI 숏폼 드라마 속 화장품 1장 — K뷰티</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>AI 최신 동향<span class="no">05 / 12</span></span><h2 class="stitle">AI 최신 동향</h2><div class="rule"></div><div class="row"><article class="nc"><span class="kick">차량 설계</span><h3>Mazda × OpenAI Astra</h3><p class="flow"><span class="s">Mazda와 OpenAI가 AI 에이전트로 차량 설계를 시험합니다.</span><span class="s">시뮬레이션으로 충돌 부품과 공기 흐름을 봅니다.</span><span class="s read">설계 검토에도 <span class="n">에이전트</span>가 들어갑니다.</span></p><p class="src">출처: OpenAI 공식 블로그 · 2026-12-09<br><span class="org"><a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article><article class="nc"><span class="kick">정책 연구</span><h3>구글 Policy Compass</h3><p class="flow"><span class="s">구글이 정책 담당자용 AI 연구 비서를 함께 설계합니다.</span><span class="s">남아공에서 정책 초안을 미리 시험하게 돕습니다.</span><span class="s read">공공 영역도 <span class="n">AI 비서</span>로 초안을 다듬습니다.</span></p><p class="src">출처: Google AI 공식 블로그 · 2026-12-09<br><span class="org"><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article><article class="nc"><span class="kick">AI 안전</span><h3>ChatGPT 폭력 예방 장치</h3><p class="flow"><span class="s">OpenAI가 Moonshot과 ChatGPT 안전장치를 강화합니다.</span><span class="s">대화 중 경고하고 계정을 일시 정지합니다.</span><span class="s read">AI 서비스도 <span class="n">위험 대화</span>에 먼저 대응합니다.</span></p><p class="src">출처: OpenAI 공식 블로그 · 2026-12-09<br><span class="org"><a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">&#128161; 우리 회사 적용</span><ul><li>AI 차량 설계 1장 — Mazda × OpenAI</li><li>정책 연구 AI 비서 1장 — Google</li><li>대화 중 안전장치 1장 — OpenAI</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>소비시장 동향 ①<span class="no">06 / 12</span></span><h2 class="stitle">소비시장 동향 ①</h2><div class="rule"></div><div class="row"><article class="nc"><span class="kick">ESG 실천</span><h3>ESG 2연패 · K-ESG 표창</h3><ul class="dl"><li><b>삼성화재</b><p>손보업계 첫 <span class="n">ESG 우수기업</span> 2년 연속 선정, CDP A등급입니다.</p><a href="http://www.ttlnews.com/news/articleView.html?idxno=3170233">기사 보기</a></li><li><b>농림식품기술기획평가원</b><p>K-ESG대상에서 <span class="n">국회 농해수위원장 표창</span>을 받았습니다.</p><a href="https://www.sisajournal.com/news/articleView.html?idxno=396279">기사 보기</a></li></ul><p class="src">국내 매체 보도 · 2026-12-09</p></article><article class="nc"><span class="kick">정책·제도</span><h3>문예회관 지원 · R&amp;D 설명회</h3><ul class="dl"><li><b>한국문화예술회관연합회</b><p>특성화 지원으로 <span class="n">17개 시도</span> 문예회관의 공연 제작을 도왔습니다.</p><a href="https://www.cnbizm.com/news/articleView.html?idxno=324295">기사 보기</a></li><li><b>성남산업진흥원</b><p>정부 R&amp;D·정책자금을 안내하고 <span class="n">기업별 상담</span>을 했습니다.</p><a href="https://www.ajunews.com/view/20261209095141836">기사 보기</a></li></ul><p class="src">국내 매체 보도 · 2026-12-09</p></article><article class="nc"><span class="kick">소비 흐름</span><h3>불황형 겨울 · 올해의 검색어</h3><ul class="dl"><li><b>불황형 겨울 소비</b><p>다이소·CU <span class="n">초저가 뷰티</span>와 패딩 대신 껴입기가 뜹니다.</p><a href="https://www.mediapen.com/news/view/1143563">기사 보기</a></li><li><b>구글 올해의 검색어</b><p>2026년 1위는 <span class="n">제미나이</span>, 삼전닉스·두쫀쿠도 올랐습니다.</p><a href="https://www.slist.kr/news/articleView.html?idxno=788405">기사 보기</a></li></ul><p class="src">국내 매체 보도 · 2026-12-09</p></article></div><div class="apply"><span class="apply-tag">&#128161; 우리 회사 적용</span><ul><li>삼성화재 ESG 2년 연속 카드뉴스 1장</li><li>문예회관 특성화 지원 카드뉴스 1장</li><li>불황형 겨울 소비 카드뉴스 1장</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>소비시장 동향 ②<span class="no">07 / 12</span></span><h2 class="stitle">소비시장 동향 ②</h2><div class="rule"></div><div class="row"><article class="nc"><span class="kick">식품 조사</span><h3>식품소비행태조사 발표</h3><p class="flow"><span class="s">농경연이 <span class="n">11일</span> aT센터에서 식품소비행태조사를 발표합니다.</span><span class="s">구입·외식·식생활을 보고 2027년 소비를 전망합니다.</span><span class="s read">식품 업체엔 <span class="n">소비 트렌드 숏폼</span>을 제안합니다.</span></p><p class="src">출처: 농민신문·라이브뉴스 보도 · 2026-12-09<br><span class="org"><a href="https://www.nongmin.com/article/20261209500020" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.livesnews.com/news/article.html?no=66850" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">정원 박람회</span><h3>2027 서울국제정원박람회</h3><p class="flow"><span class="s">2027 서울국제정원박람회가 <span class="n">남산</span>에서 열릴 예정입니다.</span><span class="s">서울시의원들이 8일 남산 한국숲정원 일대를 봤습니다.</span><span class="s read">조경·정원 업체엔 <span class="n">박람회 준비 숏폼</span>을 제안합니다.</span></p><p class="src">출처: 베타뉴스·디스커버리뉴스 보도 · 2026-12-09<br><span class="org"><a href="https://www.betanews.net/article/view/beta202612090106" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.discoverynews.kr/news/articleView.html?idxno=1109239" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">R&amp;D 공모</span><h3>농진청 2027 R&amp;D 공모</h3><p class="flow"><span class="s">농진청이 2027년 농업과학기술 R&amp;D 과제를 공모합니다.</span><span class="s">접수는 내년 <span class="n">1월 4일</span>까지입니다.</span><span class="s read">농업 기술 기업엔 <span class="n">과제 소개 영상</span>을 제안합니다.</span></p><p class="src">출처: 원예산업신문 보도 · 2026-12-09<br><span class="org"><a href="http://www.wonyesanup.co.kr/news/articleView.html?idxno=66553" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">&#128161; 우리 회사 적용</span><ul><li>식품소비행태조사 소비 트렌드 숏폼 4편</li><li>서울국제정원박람회 준비 숏폼 4편</li><li>농진청 R&amp;D 과제 소개 영상 4편</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>판촉 품목 검색 수요<span class="no">08 / 12</span></span><h2 class="stitle">판촉 품목 검색 수요</h2><div class="rule"></div><div class="row"><article class="nc"><span class="kick">실용 판촉</span><h3>우산 검색, 35.1% 증가</h3><p class="flow"><span class="s">우산은 <span class="n">56,100건</span>, 1주 전보다 35.1% 늘었습니다.</span><span class="s">담요는 14.8% 줄어 34,500건입니다.</span><span class="s read">겨울 판촉물로 <span class="n">우산</span>도 권합니다.</span></p><p class="src">출처: 네이버 검색광고 키워드 도구 · 2026-12-10 수집</p></article><article class="nc"><span class="kick">판촉 수요</span><h3>판촉물 검색, 3.0% 증가</h3><p class="flow"><span class="s">판촉물은 <span class="n">34,000건</span>, 1주 전보다 3.0% 늘었습니다.</span><span class="s">웰컴키트는 4.2% 줄어 2,280건입니다.</span><span class="s read">새해 인사 판촉물은 <span class="n">이번 주</span>에 제안합니다.</span></p><p class="src">출처: 네이버 검색광고 키워드 도구 · 2026-12-10 수집</p></article><article class="nc"><span class="kick">연말 답례</span><h3>답례품 검색, 2.9% 증가</h3><p class="flow"><span class="s">답례품은 <span class="n">104,800건</span>, 1주 전보다 2.9% 늘었습니다.</span><span class="s">텀블러는 3.8% 줄어 126,200건입니다.</span><span class="s read">송년회 선물은 <span class="n">답례품</span>으로 묶어 제안합니다.</span></p><p class="src">출처: 네이버 검색광고 키워드 도구 · 2026-12-10 수집</p></article></div><p class="foot-note">네이버 검색광고 월간 검색수입니다. <span class="n">구매가 아니라 찾는 횟수</span>입니다.</p></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>콘텐츠 기획 제안<span class="no">09 / 12</span></span><h2 class="stitle">콘텐츠 기획 제안</h2><div class="rule"></div><div class="wo"><div class="wo-r wo-h"><span>만들 것</span><span>규격</span><span>채널</span><span>타깃</span><span>근거</span><span style="text-align:right">마감</span></div><div class="wo-r"><div><div class="wo-t">식품 업체 「소비 트렌드 숏폼」 제안 4장</div><p class="wo-why">농경연 식품소비행태조사 11일 aT센터 발표.</p></div><div class="wo-fmt"><i class="mock sl"></i><em>16:9<br>4장</em></div><div class="wo-c">영업 제안서</div><div class="wo-c mut">식품 업체</div><span class="wo-src">07쪽</span><div class="wo-due">12/10<small>목</small></div></div><div class="wo-r"><div><div class="wo-t">문구 업체 「팝콘펜·새해 달력 숏폼」 제안 1장</div><p class="wo-why">팝콘펜 7위→1위(+315%), 달력 10위→4위(+83%).</p></div><div class="wo-fmt"><i class="mock sl"></i><em>16:9<br>1장</em></div><div class="wo-c">영업 제안서</div><div class="wo-c mut">문구·인쇄 업체</div><span class="wo-src">12쪽</span><div class="wo-due">12/11<small>금</small></div></div><div class="wo-r"><div><div class="wo-t">항만 기업 「터미널 소개 영상 구독」 제안 4장</div><p class="wo-why">탄소중립항만 전략, 5개 항만 13兆 시장.</p></div><div class="wo-fmt"><i class="mock sl"></i><em>16:9<br>4장</em></div><div class="wo-c">영업 제안서</div><div class="wo-c mut">항만 에너지 기업</div><span class="wo-src">01쪽</span><div class="wo-due">12/14<small>월</small></div></div><div class="wo-r"><div><div class="wo-t">일본 진출 K뷰티 「상품 상세 영상 구독」 제안 4장</div><p class="wo-why">큐텐재팬 뷰티 어워즈 62개 부문 중 44개 1위.</p></div><div class="wo-fmt"><i class="mock sl"></i><em>16:9<br>4장</em></div><div class="wo-c">영업 제안서</div><div class="wo-c mut">일본 진출 K뷰티</div><span class="wo-src">02쪽</span><div class="wo-due">12/15<small>화</small></div></div><div class="wo-r"><div><div class="wo-t">조경·정원 업체 「박람회 준비 숏폼」 제안 4장</div><p class="wo-why">2027 서울국제정원박람회 남산 개최 예정.</p></div><div class="wo-fmt"><i class="mock sl"></i><em>16:9<br>4장</em></div><div class="wo-c">영업 제안서</div><div class="wo-c mut">조경·정원 업체</div><span class="wo-src">07쪽</span><div class="wo-due">12/16<small>수</small></div></div></div><div class="srcbar"><b>정하는 방식</b>마감이 빠른 순으로 놓았습니다. 같은 주제는 5영업일에 한 번만 올리고, 다시 올릴 때는 이번 주 핵심으로 표시합니다.</div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>AI 기술 적용 제안<span class="no">10 / 12</span></span><h2 class="stitle">AI 기술 적용 제안</h2><div class="rule"></div><p class="lead">오늘은 <span class="n">자산 정리기 · AI 비용 정산 · 스토리보드</span>를 손봅니다.</p><div class="row"><article class="nc"><span class="kick">결과물 찾기</span><h3>Claude 탐색 페이지</h3><p class="flow"><span class="s">TechCrunch: Claude, 동료 아티팩트 찾는 페이지 공개.</span><span class="s">자산 정리기에서 결과물 검색이 되는지 확인.</span><span class="s read">에이전트 결과물을 <span class="n">한 목록</span>에서 찾게 합니다.</span></p><p class="src">근거: TechCrunch 보도 · 2026-12-09<br><span class="org"><a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article><article class="nc"><span class="kick">AI 사용량</span><h3>OpenAI, 전력·물 사용 추정</h3><p class="flow"><span class="s">OpenAI: ChatGPT·Codex 질의의 전력·물 추정 연구 공개.</span><span class="s">AI 비용 정산에서 토큰 외 사용량도 확인되는지 점검.</span><span class="s read">월 보고에 <span class="n">전력 추정</span> 칸을 시험합니다.</span></p><p class="src">근거: OpenAI 공식 블로그 · 2026-12-09<br><span class="org"><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article><article class="nc"><span class="kick">AI 광고</span><h3>11번가, AI 광고 대상</h3><p class="flow"><span class="s">아이뉴스24: 11번가 AI 광고, 광고비 32% 줄였다고 보도.</span><span class="s">스토리보드에 장면별 제작비가 남는지 확인.</span><span class="s read">AI 장면마다 <span class="n">제작비·조회수</span>를 함께 적습니다.</span></p><p class="src">근거: 아이뉴스24 보도 · 2026-12-09<br><span class="org"><a href="http://www.inews24.com/view/2035685" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">&#128161; 우리 회사 적용</span><ul><li>자산 정리기: 에이전트 결과물 한 목록 검색 시험</li><li>AI 비용 정산: 월 보고에 전력 추정 칸 시험</li><li>스토리보드: AI 장면별 제작비·조회수 기록 칸</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>공공 입찰 · 경쟁 동향<span class="no">11 / 12</span></span><h2 class="stitle">공공 입찰 · 경쟁 동향</h2><div class="rule"></div><p class="lead">새 공고는 없고, <span class="n">피처링 · 하리니 · 네이버</span>를 봅니다.</p><div class="row"><article class="nc"><span class="kick">경쟁 · 피처링</span><h3>피처링, 미국 진출 타진</h3><p class="flow"><span class="s">피처링, 일본 이어 뉴욕서 AI 소셜데이터 사업 모색.</span><span class="s">우리는 섭외·집행 범위 밖, 국내 사장님 대상(경쟁 정리).</span><span class="s read">섭외 대신 <span class="n">제작 원가</span>로 차이를 설명합니다.</span></p><p class="src">출처: 벤처스퀘어·머니투데이 보도 · 2026-12-09<br><span class="org"><a href="https://www.venturesquare.net/1135511/" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://www.mt.co.kr/future/2026/12/09/2026120908400217978" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">경쟁 · 팀리미티드</span><h3>하리니, 주간 이용자 10만</h3><p class="flow"><span class="s">팀리미티드, 「하리니」 한 달 만에 주간 이용자 10만명 발표.</span><span class="s">우리 쪽 실구매 데이터가 연결되는지 확인.</span><span class="s read">고객DB에 <span class="n">구매 반응</span> 칸을 둘지 검토합니다.</span></p><p class="src">출처: 이코노믹리뷰·플래텀 보도 · 2026-12-09<br><span class="org"><a href="https://www.econovill.com/news/articleView.html?idxno=760111" target="_blank" rel="noopener">원문 1 &#8599;</a> · <a href="https://platum.kr/archives/300684" target="_blank" rel="noopener">원문 2 &#8599;</a></span></p></article><article class="nc"><span class="kick">경쟁 · 네이버</span><h3>네이버, 창작자에 연 150억</h3><p class="flow"><span class="s">네이버, AI 브리핑 뒤 창작자에 연 150억원 쓴다고 밝힘.</span><span class="s">우리는 블로그 작업실·감독으로 국내 검색 대응(경쟁 정리).</span><span class="s read">블로그 글에 <span class="n">직접 겪은 경험</span>을 한 단락 넣습니다.</span></p><p class="src">출처: 국민일보 보도 · 2026-12-09<br><span class="org"><a href="https://www.kmib.co.kr/article/20261209501726" target="_blank" rel="noopener">원문 보기 &#8599;</a></span></p></article></div><div class="apply"><span class="apply-tag">&#128161; 우리 회사 적용</span><ul><li>블로그 작업실: 글마다 직접 경험 한 단락 넣기</li><li>고객DB: 게시 콘텐츠 구매 반응 칸 검토 1건</li><li>입찰·공모전: 새 공고 없음, 정원박람회 공고 확인</li></ul></div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide"><div class="inner"><span class="chip"><i></i>상품 카테고리 진단표<span class="no">12 / 12</span></span><h2 class="stitle">상품 카테고리 진단표</h2><div class="rule"></div><div class="dwide">
+<div class="panel"><h4>중분류 진단표 · 소분류까지</h4>
+<table class="dtable"><thead><tr><th>순위 / 대분류 &gt; 중분류 › 소분류</th><th>현재지수</th><th>7일</th><th>40대 이상</th></tr></thead>
+<tbody><tr><td><span class="rk">01</span><span class="nb">식품 &gt; 빵/베이커리</span></td><td>7.7</td><td class="up">↑ +11%</td><td>74%</td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">케이크</span><span class="kw">케익팩토리딜리버리 · 크리스마스케이크예약</span></td><td>20.7</td><td class="up">↑ +28%</td><td></td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">생지/냉동반죽</span><span class="kw">밀베이킹랩 · 소금빵생지</span></td><td>8.0</td><td class="up">↑ +18%</td><td></td></tr><tr><td><span class="rk">02</span><span class="nb">패션잡화 &gt; 여성가방</span></td><td>41.3</td><td class="up">↑ +9%</td><td>83%</td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">백팩</span><span class="kw">백팩 · 키플링백팩</span></td><td>9.0</td><td class="up">↑ +13%</td><td></td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">에코백</span><span class="kw">트레이더조가방 · 트레이더조에코백</span></td><td>4.5</td><td class="up">↑ +12%</td><td></td></tr><tr><td><span class="rk">03</span><span class="nb">생활/건강 &gt; 문구/사무용품</span></td><td>83.5</td><td class="up">↑ +8%</td><td>66%</td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">다이어리/플래너</span><span class="kw">탁상달력 · 2027탁상달력</span></td><td>14.0</td><td class="up">↑ +21%</td><td></td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">필기도구</span><span class="kw">쿠루토가다이브 · 팝콘펜</span></td><td>12.1</td><td class="up">↑ +16%</td><td></td></tr><tr><td><span class="rk">04</span><span class="nb">생활/건강 &gt; 주방용품</span></td><td>92.0</td><td class="up">↑ +5%</td><td>—</td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">식기</span><span class="kw">코렐 · 수저세트</span></td><td>12.0</td><td class="up">↑ +13%</td><td></td></tr><tr class="sub"><td><span class="sb">└</span><span class="nb">프라이팬</span><span class="kw">테팔매직핸즈 · 프라이팬</span></td><td>5.9</td><td class="up">↑ +13%</td><td></td></tr></tbody></table>
+<p class="dnote">소분류 옆 회색 글씨는 그 안에서 순위가 뛴 검색어입니다.</p></div>
+<div class="dgrid big"><article><em>01 성탄 케이크</em><b>빵/베이커리</b><p>7일간 +11%(지수 7.7)입니다. 케이크 +28% · 생지/냉동반죽 +18%. 파라타생지 8위→2위(+187%), 슈톨렌 5위→1위(+57%), 크리스마스케이크예약 14위→4위 — 성탄 케이크와 홈베이킹을 미리 찾는 듯합니다.</p></article><article><em>02 연말 가방</em><b>여성가방</b><p>7일간 +9%(지수 41.3)입니다. 백팩 +13% · 에코백 +12%. 루이비통가방 2위→1위(+40%), 구찌가방 4위→3위(+22%), 버버리가방 14위→7위 — 연말 선물로 브랜드 가방을 찾는 듯합니다.</p></article><article><em>03 연말 식기</em><b>주방용품</b><p>7일간 +5%(지수 92.0)입니다. 식기 +13% · 프라이팬 +13%. 스타벅스헬로키티 10위→5위(+63%), 덴비 12위→8위, 코렐은 식기 부문 8위→5위 — 연말 선물·집들이 식기를 찾는 듯합니다.</p></article><article class="action"><em>04 오늘의 액션</em><b>새해 문구</b><p>문구/사무용품 +8%(지수 83.5) 중 다이어리/플래너 +21% · 필기도구 +16%. 팝콘펜 7위→1위(+315%), 달력 10위→4위(+83%), 2027탁상달력 17위→10위 — 새해 문구를 미리 찾습니다. 「팝콘펜·새해 달력 숏폼」을 제안합니다(09쪽).</p></article></div></div>
+<div class="srcbar"><b>수집 소스</b>네이버 데이터랩 쇼핑인사이트 공식 API · 중분류 단위 일간 클릭 상대지수(판매량 아님) · 2026-12-10 수집</div></div><div class="wm">조선혁신소</div></section></div><div class="frame"><section class="slide kit"><div class="inner">
+<h2 class="stitle">Contact us</h2><div class="rule"></div>
+<p class="kit-sub">아이콘을 누르면 각 채널로 바로 연결됩니다.</p>
+<div class="chgrid"><a class="ch" href="https://joseonlab.co.kr"><img class="ch-ico" src="https://joseonlab.github.io/joseonlab-newsletter/assets/joseonlab.png" alt=""><span><span class="ch-nm">조선혁신소</span><span class="ch-id">joseonlab.co.kr</span></span><span class="arw">&#8599;</span></a><a class="ch" href="https://wecandoitlab.co.kr"><img class="ch-ico" src="https://joseonlab.github.io/joseonlab-newsletter/assets/wecandoitlab.png" alt=""><span><span class="ch-nm">위캔두잇</span><span class="ch-id">wecandoitlab.co.kr</span></span><span class="arw">&#8599;</span></a><a class="ch" href="https://instagram.com/joseonlab"><img class="ch-ico" src="https://joseonlab.github.io/joseonlab-newsletter/assets/instagram.png" alt=""><span><span class="ch-nm">조선혁신소</span><span class="ch-id">@joseonlab</span></span><span class="arw">&#8599;</span></a><a class="ch" href="https://instagram.com/joseontoon"><img class="ch-ico" src="https://joseonlab.github.io/joseonlab-newsletter/assets/instagram.png" alt=""><span><span class="ch-nm">조선툰</span><span class="ch-id">@joseontoon</span></span><span class="arw">&#8599;</span></a><a class="ch" href="https://youtube.com/@wecandoit_kr"><img class="ch-ico" src="https://joseonlab.github.io/joseonlab-newsletter/assets/youtube.png" alt=""><span><span class="ch-nm">위캔두잇</span><span class="ch-id">@wecandoit_kr</span></span><span class="arw">&#8599;</span></a><div class="ch"><svg class="ch-ico" viewBox="0 0 24 24" role="img" aria-label="직통전화"><rect width="24" height="24" rx="6" fill="#1B3357"></rect><path d="M8.6 6.4c.5 0 .8.3 1 .7l.8 1.9c.2.4.1.9-.3 1.2l-.9.7c.7 1.5 1.9 2.7 3.4 3.4l.7-.9c.3-.4.8-.5 1.2-.3l1.9.8c.4.2.7.5.7 1v2c0 .7-.6 1.2-1.3 1.1C10.6 17.4 6.6 13.4 6.1 8c-.1-.7.4-1.3 1.1-1.3h1.4z" fill="#fff"></path></svg><span><span class="ch-nm">직통전화</span><span class="ch-id">070-4736-5017</span></span></div></div>
+<div class="kit-foot"><span style="color:var(--ttl);font-weight:900">조선혁신소</span>
+<span>콘텐츠와 기술로 새로운 가능성을 만듭니다.</span></div></div></section></div></div>
+<script>(function(){function f(){document.querySelectorAll('.frame').forEach(function(x){
+x.firstElementChild.style.setProperty('--s',x.clientWidth/1280)});
+document.querySelectorAll('.slide .inner').forEach(function(e){var W=1080,k=1;e.style.transform='';e.style.width=W+'px';for(var i=0;i<30;i++){var h=e.clientHeight,n=e.scrollHeight;if(n*k<=h+0.5)break;k=Math.min(h/n,k*0.995);e.style.width=(W/k).toFixed(2)+'px';e.style.transform='scale('+k.toFixed(4)+')'}})}
+f();addEventListener('resize',f);if(document.fonts&&document.fonts.ready){document.fonts.ready.then(f)}})();</script>
